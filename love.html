@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>5th</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Floating hearts (decorations) -->
+  <div class="heart" style="--x: -300px; --y: -480px; --d:10s; left:10%; top:70%"></div>
+  <div class="heart" style="--x: 240px; --y: -520px; --d:12s; left:80%; top:75%"></div>
+  <div class="heart" style="--x: -180px; --y: -600px; --d:14s; left:25%; top:90%"></div>
+  <div class="heart" style="--x: 200px; --y: -700px; --d:16s; left:60%; top:95%"></div>
+
+  <div class="letter-wrap">
+    <div class="letter-body">
+
+      <!-- Photo (click to play/pause music) -->
+      <img src="jamzy.jpg" alt="Our Memory" class="letter-photo" id="photo">
+
+      <!-- Hidden music -->
+      <audio id="loveSong" src="Oasis - Stand By Me.mp3"></audio>
+
+      <h1>My Dearest, Zyra</h1>
+
+      <p>
+        happy 5th monthsary, bebe. tatag eh noh talagang natiis mo ako until now, hehe. wala lang, gusto ko lang itry to. simple lang naman siya gawin, para naman may silbi pagiging IT ko.
+      </p>
+      <p>
+        i can't thank you enough, bebe sa araw-araw na pagmamahal na pinaparamdam mo sakin. i'm just so happy sa mga bagay na nangyayari at mga nagawa natin together. unti-unti natin nagagawa yung mga plano natin before, and looking forward pa ako sa marami pa.
+      </p>
+      <p>
+        lagi mo lang tandaan, bebe, na i'm here lang para suportahan ka sa lahat. proud ako sayo palagi, and lagi ko nakikita yung hard work mo sa mga ginagawa mo sa school man o sa work mo. alam kong the best ka sa lahat ng bagay, kaya isa yun sa hinahangaan at minamahal ko sayo. sana wag ka magbago, bebe. sana buong buhay ko makasama kita. salamat palagi sa buhay na meron ka, bebe, kasi nabuo yung pagkatao ko simula nung dumating ka. kaya pangako ko sayo na mamahalin kita palagi at di ako mawawala sayo kailanman. happy monthsary ulit, bebe ko I love you so much, honey.
+      </p>
+
+      <div class="signature">
+        Forever Yours,<br>
+        <span> Jam Malec</span>
+      </div>
+
+      <div class="hearts-row">
+        <div class="mini-heart"></div>
+        <div class="mini-heart"></div>
+        <div class="mini-heart"></div>
+        <div class="mini-heart"></div>
+        <div class="mini-heart"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Music play/pause script -->
+  <script>
+    const photo = document.getElementById("photo");
+    const loveSong = document.getElementById("loveSong");
+    let isPlaying = false;
+
+    photo.addEventListener("click", () => {
+      if (!isPlaying) {
+        loveSong.play();
+        photo.classList.add("playing");
+        isPlaying = true;
+      } else {
+        loveSong.pause();
+        photo.classList.remove("playing");
+        isPlaying = false;
+      }
+    });
+  </script>
+</body>
+</html>
